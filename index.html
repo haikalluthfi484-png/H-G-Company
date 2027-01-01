@@ -237,4 +237,234 @@
     .shopee-box p { color: #DCDCDC; max-width: 600px; }
 
     /* Location & Footer */
-    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .info-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .info-card h3 { color: var(--ink); margin-bottom: 8px; font-size: 1.05rem; }
+    .info-card p, .info-card a { color: var(--ink-soft); font-size: 0.94rem; text-decoration: none; }
+    footer {
+      background: #0D0D0D;
+      color: #CFCFCF;
+      text-align: center;
+      padding: 26px 20px;
+      font-size: 0.88rem;
+    }
+    footer span { color: var(--gold); font-weight: 700; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 92vw; max-height: 86vh; border-radius: 14px; border: 2px solid var(--gold); }
+
+    @media (max-width: 860px) {
+      .hero-inner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#">
+        <img src="WhatsApp%20Image%202027-01-01%20at%2016.16.48.jpeg" alt="Logo H&G Company" />
+        <div>
+          <strong>H&amp;G COMPANY</strong>
+          <span>Hangtag Printing Studio</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#produk">Produk</a>
+        <a href="#lokasi">Alamat</a>
+        <a class="btn btn-gold" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge">H&amp;G Company</div>
+        <h1>Hangtag <span>Elegan</span> untuk Identitas Brand Anda</h1>
+        <p>
+          H&amp;G Company menghadirkan berbagai pilihan gaya hangtag untuk kebutuhan fashion, distro, butik, dan
+          UMKM — mulai dari aksen foil emas, potongan sudut khusus, label perawatan, hingga kemasan set.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Belanja di Shopee</a>
+          <a class="btn btn-outline" href="#produk">Jelajahi Produk</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="WhatsApp%20Image%202027-01-01%20at%2016.16.48.jpeg" alt="Profil H&G Company" />
+        <p>Kertas tebal, detail cetak tajam, opsi foil &amp; potongan custom untuk memperkuat nilai jual produk Anda.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="produk" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Ragam Produk &amp; Gaya Hangtag</h2>
+          <div class="line"></div>
+        </div>
+        <p>Klik gambar untuk melihat detail lebih besar. Untuk pembelian dan pilihan varian, langsung lanjut ke Shopee kami.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(8).jpeg" alt="Hangtag Burgundy Gold Floral" />
+          <div class="card-body">
+            <span class="tag">Foil &amp; Eyelet</span>
+            <h3>Burgundy Gold Floral</h3>
+            <p>Nuansa merah marun dengan detail ornamen emas dan ring logam untuk kesan butik klasik.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(7).jpeg" alt="Hangtag Matte Black Gold Border" />
+          <div class="card-body">
+            <span class="tag">Luxury Cut</span>
+            <h3>Black Matte Gold Frame</h3>
+            <p>Potongan sudut miring dengan bingkai emas tipis dan emblem berwibawa.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(6).jpeg" alt="Hangtag Minimalist Black Size" />
+          <div class="card-body">
+            <span class="tag">Minimalis</span>
+            <h3>Minimalist Black Label</h3>
+            <p>Tampilan bersih beraksen tipografi tegas yang mudah dipadukan dengan berbagai lini pakaian.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(5).jpeg" alt="Hangtag White Care Icon" />
+          <div class="card-body">
+            <span class="tag">Clean &amp; Care</span>
+            <h3>White Textured + Care</h3>
+            <p>Kartu putih bertekstur dengan ikon perawatan pakaian dan tali bernuansa alami.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(4).jpeg" alt="Hangtag Shield Gold Foil" />
+          <div class="card-body">
+            <span class="tag">Hotprint Emas</span>
+            <h3>Emblem Shield Gold</h3>
+            <p>Kombinasi kartu putih tebal, aksen foil emas, dan tali kepang yang senada.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(3).jpeg" alt="Hangtag Pastel Double Tag" />
+          <div class="card-body">
+            <span class="tag">Double Tag</span>
+            <h3>Pastel Double Hangtag</h3>
+            <p>Dua lapis hangtag warna lembut dengan sudut membulat dan sentuhan peniti emas.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22%20(2).jpg" alt="Hangtag Dark Editorial" />
+          <div class="card-body">
+            <span class="tag">Editorial</span>
+            <h3>Dark Editorial Tag</h3>
+            <p>Kontras hitam pekat dengan tata letak simetris untuk koleksi khusus.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="WhatsApp%20Image%202027-01-01%20at%2013.14.22.jpeg" alt="Hangtag Packaging Set" />
+          <div class="card-body">
+            <span class="tag">Gift Ready</span>
+            <h3>White Tag Packaging Set</h3>
+            <p>Cocok dipadukan dengan box eksklusif dan aksen tali emas untuk presentasi produk.</p>
+            <a class="card-link" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Beli di Shopee →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="shopee-box">
+        <div>
+          <div class="badge">Pembelian Resmi</div>
+          <h2>Tertarik dengan Gaya Hangtag Kami?</h2>
+          <p>Semua transaksi dan pemilihan katalog dilakukan langsung melalui toko resmi H&amp;G Company di Shopee.</p>
+        </div>
+        <a class="btn btn-gold" href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">Buka Toko Shopee H&amp;G Company</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="lokasi" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Informasi &amp; Lokasi</h2>
+          <div class="line"></div>
+        </div>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Alamat</h3>
+          <p>Komplek GPI Blok C4, Ds. Sinangpanon, Kec. Banjaran, Kab. Bandung</p>
+        </div>
+        <div class="info-card">
+          <h3>Telepon</h3>
+          <p><a href="https://wa.me/6285151266960" target="_blank" rel="noopener noreferrer">0851-5126-6960</a></p>
+        </div>
+        <div class="info-card">
+          <h3>Shopee Resmi</h3>
+          <p><a href="https://s.shopee.co.id/9V4GYsPhfW" target="_blank" rel="noopener noreferrer">s.shopee.co.id/9V4GYsPhfW</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> <span>H&amp;G Company</span> — Banjaran, Kabupaten Bandung.
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightboxImg" src="" alt="Preview Hangtag" />
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    document.querySelectorAll('.card img').forEach((img) => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+      });
+    });
+    lightbox.addEventListener('click', () => lightbox.classList.remove('open'));
+  </script>
+</body>
+</html>
